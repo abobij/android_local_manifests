@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- HP MSM8996 device, common, kernel, and vendor repositories -->
+  <project path="device/hp/msm8996-common" name="abobij/android_device_hp_msm8996-common" remote="github" revision="lineage-17.1" />
+  <project path="device/hp/raptor" name="abobij/android_device_hp_raptor" remote="github" revision="lineage-17.1" />
+  <project path="device/hp/falkon" name="abobij/android_device_hp_falkon" remote="github" revision="lineage-17.1" />
+  <project path="kernel/hp/msm8996" name="abobij/android_kernel_hp_msm8996" remote="github" revision="lineage-17.1" />
+  <project path="vendor/hp" name="abobij/proprietary_vendor_hp" remote="github" revision="lineage-17.1" />
+
+  <!-- Patched LineageOS platform repositories required by legacy 7.1.2/8.1.0 HP blobs -->
+  <remove-project name="LineageOS/android_frameworks_av" />
+  <project path="frameworks/av" name="abobij/android_frameworks_av" remote="github" revision="lineage-17.1" />
+
+  <remove-project name="LineageOS/android_frameworks_base" />
+  <project path="frameworks/base" name="abobij/android_frameworks_base" remote="github" revision="lineage-17.1" />
+
+  <remove-project name="LineageOS/android_frameworks_native" />
+  <project path="frameworks/native" name="abobij/android_frameworks_native" remote="github" revision="lineage-17.1" />
+
+  <remove-project name="LineageOS/android_hardware_interfaces" />
+  <project path="hardware/interfaces" name="abobij/android_hardware_interfaces" remote="github" revision="lineage-17.1" />
+
+  <remove-project name="LineageOS/android_hardware_qcom_display" />
+  <project path="hardware/qcom-caf/msm8996/display" name="abobij/android_hardware_qcom_display" groups="pdk-qcom,qcom,qcom_display" remote="github" revision="lineage-17.1-caf-msm8996" />
+
+  <remove-project name="LineageOS/android_packages_apps_Settings" />
+  <project path="packages/apps/Settings" name="abobij/android_packages_apps_Settings" remote="github" revision="lineage-17.1" />
+</manifest>
